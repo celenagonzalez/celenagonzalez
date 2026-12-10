@@ -20,7 +20,7 @@ Contacto:
 
 📬 celenasasha98@gmail.com 
 
-💼 linkedin.com/in/dev-cele-javascript
+💼 linkedin.com/in/celenasashagonz
 
 📱  +54 351 5099084
 
