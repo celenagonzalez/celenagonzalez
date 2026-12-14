@@ -1,19 +1,14 @@
-👋 Hola, Mi nombre es Celena, tengo 23 años y vivo en Córdoba, Argentina 🌍.
+Córdoba, Argentina 🌍.
 
-🎓 Graduada como Full Stack Web Developer, en HENRY BOOTCAMP con siguientes tecnologías: 
+🎓 Full Stack Web Developer, en HENRY BOOTCAMP con siguientes tecnologías: 
 
  🔨 🔧
- 
- 
 - Node.js /Express
 - PostgreSQL
 - Sequelize
 - React / Redux
 - HTML
 - CSS
-
-
-
 🔨 🔧
 
 Contacto:
