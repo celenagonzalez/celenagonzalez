@@ -1,15 +1,14 @@
-Córdoba, Argentina 🌍.
+🎓 Full Stack Web Developer, HENRY BOOTCAMP: 
 
-🎓 Full Stack Web Developer, en HENRY BOOTCAMP con siguientes tecnologías: 
-
- 🔨 🔧
+ 🔨 🔧 Tecnologías : 
+- JavaScript 
 - Node.js /Express
 - PostgreSQL
 - Sequelize
 - React / Redux
 - HTML
 - CSS
-🔨 🔧
+
 
 Contacto:
 
@@ -17,6 +16,6 @@ Contacto:
 
 💼 linkedin.com/in/celenasashagonz
 
-
+Córdoba, Argentina 🌍.
 
 
