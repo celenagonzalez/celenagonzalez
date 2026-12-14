@@ -17,8 +17,6 @@ Contacto:
 
 💼 linkedin.com/in/celenasashagonz
 
-📱  +54 351 5099084
-
 
 
 
